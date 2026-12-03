@@ -3,8 +3,8 @@
   "execution": "data",
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
-  "version": "1.8.0",
-  "description": "22 animated ASCII wallpapers (17 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+  "version": "1.9.0",
+  "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
     "url": "https://github.com/dohaidang"
@@ -350,6 +350,21 @@
         "id": "christmas-exe-sidebar-light",
         "title": "ASCII · Christmas.exe (light sidebar)",
         "path": "themes/christmas-sidebar-light.json"
+      },
+      {
+        "id": "four-seasons",
+        "title": "ASCII · Four Seasons",
+        "path": "themes/seasons.json"
+      },
+      {
+        "id": "four-seasons-sidebar-dark",
+        "title": "ASCII · Four Seasons (dark sidebar)",
+        "path": "themes/seasons-sidebar-dark.json"
+      },
+      {
+        "id": "four-seasons-sidebar-light",
+        "title": "ASCII · Four Seasons (light sidebar)",
+        "path": "themes/seasons-sidebar-light.json"
       }
     ],
     "terminalThemes": [
@@ -462,6 +477,11 @@
         "id": "christmas-exe-term",
         "title": "ASCII · Christmas.exe",
         "path": "terminal/christmas.json"
+      },
+      {
+        "id": "four-seasons-term",
+        "title": "ASCII · Four Seasons",
+        "path": "terminal/seasons.json"
       }
     ],
     "iconThemes": [

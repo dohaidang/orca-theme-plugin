@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#0d2022",
+    "--foreground": "#edf5ed",
+    "--card": "#152b2a",
+    "--popover": "#193231",
+    "--sidebar": "#171717",
+    "--primary": "#e8b85e",
+    "--primary-foreground": "#241800",
+    "--accent": "#2c5147",
+    "--accent-foreground": "#f5fff9",
+    "--muted-foreground": "#b3c6c1",
+    "--border": "#41655d",
+    "--ring": "#e8b85e",
+    "--sidebar-foreground": "#f0f0f0",
+    "--sidebar-primary": "#1447e6",
+    "--sidebar-primary-foreground": "#f0f0f0",
+    "--sidebar-accent": "#262626",
+    "--sidebar-accent-foreground": "#f0f0f0",
+    "--sidebar-border": "#ffffff12",
+    "--sidebar-ring": "#525252"
+  },
+  "background": {
+    "path": "images/seasons.png",
+    "videoPath": "images/seasons.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  }
+}

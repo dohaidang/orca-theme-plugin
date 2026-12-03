@@ -7,16 +7,22 @@
 <p align="center">A little motion. A lot of characters.</p>
 
 <p align="center">
-  22 animated designs · 66 app themes · 22 terminal palettes · File and folder icons
+  23 animated designs · 69 app themes · 23 terminal palettes · File and folder icons
 </p>
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
 
-Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
+Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
 
 Every design includes a 30-second video loop and a still-image fallback. Choose matching sidebars or keep a familiar dark or light sidebar alongside your wallpaper.
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
+
+## New in v1.9.0
+
+![Four Seasons ASCII wallpaper: an old tree and swing beside a lake in autumn](images/seasons.png)
+
+**Four Seasons** follows one lakeside tree and its swing through spring blossoms, summer foliage and fireflies, autumn leaves, and winter snow. The scene uses a continuous character dissolve between seasons, then loops smoothly from winter back into spring.
 
 ## New in v1.8.0
 
@@ -41,9 +47,9 @@ Every design includes a 30-second video loop and a still-image fallback. Choose 
 
 ## What's included
 
-- **22 wallpaper designs:** 17 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
-- **66 app themes:** three sidebar variants for every design.
-- **22 terminal palettes:** a matching color palette for each scene.
+- **23 wallpaper designs:** 18 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
+- **69 app themes:** three sidebar variants for every design.
+- **23 terminal palettes:** a matching color palette for each scene.
 - **ASCII · Icons:** a file and folder icon theme to complete the workspace.
 - **Still-image fallbacks:** wallpapers remain available when video playback is unsupported or reduced motion is enabled.
 
@@ -108,6 +114,7 @@ Theme names in Orca begin with `ASCII ·`.
 | **Lemon Café** | Morning in a small café: leaf shadows swaying on the wall, steam curling from a cup, a bird crossing the window, lemons and a plant; a light design |
 | **Santa Flight** | Santa and three reindeer cross a snowy moonlit sky, dropping presents as fireworks bloom above a decorated fir |
 | **Christmas.exe** | A character-built Christmas tree slowly rotates with a spiral gold garland, colored ornaments, presents, snow and a terminal-style perspective grid |
+| **Four Seasons** | One lakeside tree and swing transition through spring petals, summer fireflies, autumn leaves and winter snow |
 
 ## Choose your sidebar style
 
@@ -142,8 +149,8 @@ Increase **Background Opacity** until text is comfortable to read, and try a dar
 
 | Folder | Contents |
 | --- | --- |
-| `themes/` | 66 app theme definitions |
-| `terminal/` | 22 terminal color palettes |
+| `themes/` | 69 app theme definitions |
+| `terminal/` | 23 terminal color palettes |
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |
 
