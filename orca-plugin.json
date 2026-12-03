@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
@@ -14,7 +14,7 @@
   "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
-    "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs"
+    "alt": "ASCII Themes: an Orca workspace with animated pixel-art wallpapers from a collection of twenty-three designs"
   },
   "engines": {
     "orca": ">=1.4.246"
