@@ -18,6 +18,27 @@ Every design includes a 30-second video loop and a still-image fallback. Choose 
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
 
+## New in v1.8.0
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="images/santa.png" alt="Santa Flight ASCII wallpaper with Santa, reindeer, snow and a decorated tree">
+    </td>
+    <td width="50%">
+      <img src="images/christmas.png" alt="Christmas.exe ASCII wallpaper with a rotating decorated tree and presents">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Santa Flight</strong></td>
+    <td align="center"><strong>Christmas.exe</strong></td>
+  </tr>
+</table>
+
+- **Santa Flight** brings the original `santa.py` scene into Orca with Santa, three running reindeer, falling presents, fireworks, layered snow and a moonlit landscape.
+- **Christmas.exe** adapts `christmas_ascii.py` into a rotating character-built tree with a five-turn gold garland, depth-aware ornaments, gifts and a terminal-inspired perspective floor.
+- Both designs include coordinated, dark-sidebar and light-sidebar variants, matching terminal palettes, 30-second seamless H.264 loops and still-image fallbacks.
+
 ## What's included
 
 - **22 wallpaper designs:** 17 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
