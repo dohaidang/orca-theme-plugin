@@ -3,8 +3,8 @@
   "execution": "data",
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
-  "version": "1.7.0",
-  "description": "21 animated ASCII wallpapers (16 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+  "version": "1.8.0",
+  "description": "22 animated ASCII wallpapers (17 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
     "url": "https://github.com/dohaidang"
@@ -335,6 +335,21 @@
         "id": "santa-flight-sidebar-light",
         "title": "ASCII · Santa Flight (light sidebar)",
         "path": "themes/santa-sidebar-light.json"
+      },
+      {
+        "id": "christmas-exe",
+        "title": "ASCII · Christmas.exe",
+        "path": "themes/christmas.json"
+      },
+      {
+        "id": "christmas-exe-sidebar-dark",
+        "title": "ASCII · Christmas.exe (dark sidebar)",
+        "path": "themes/christmas-sidebar-dark.json"
+      },
+      {
+        "id": "christmas-exe-sidebar-light",
+        "title": "ASCII · Christmas.exe (light sidebar)",
+        "path": "themes/christmas-sidebar-light.json"
       }
     ],
     "terminalThemes": [
@@ -442,6 +457,11 @@
         "id": "santa-flight-term",
         "title": "ASCII · Santa Flight",
         "path": "terminal/santa.json"
+      },
+      {
+        "id": "christmas-exe-term",
+        "title": "ASCII · Christmas.exe",
+        "path": "terminal/christmas.json"
       }
     ],
     "iconThemes": [

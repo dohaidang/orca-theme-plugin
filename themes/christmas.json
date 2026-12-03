@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#070c14",
+    "--foreground": "#edf4fb",
+    "--card": "#101923",
+    "--popover": "#14202c",
+    "--sidebar": "#0b121b",
+    "--primary": "#edbf62",
+    "--primary-foreground": "#241600",
+    "--accent": "#173428",
+    "--accent-foreground": "#effff5",
+    "--muted-foreground": "#a8b9c9",
+    "--border": "#2d4558",
+    "--ring": "#edbf62"
+  },
+  "background": {
+    "path": "images/christmas.png",
+    "videoPath": "images/christmas.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  }
+}
