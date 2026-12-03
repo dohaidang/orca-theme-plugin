@@ -7,7 +7,7 @@
 <p align="center">A little motion. A lot of characters.</p>
 
 <p align="center">
-  23 animated designs · 69 app themes · 23 terminal palettes · File and folder icons
+  23 animated designs · 63 app themes · 23 terminal palettes · File and folder icons
 </p>
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
@@ -48,7 +48,7 @@ Every design includes a 30-second video loop and a still-image fallback. Choose 
 ## What's included
 
 - **23 wallpaper designs:** 18 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
-- **69 app themes:** three sidebar variants for every design.
+- **63 app themes:** all 23 designs, plus dark and light sidebar variants for the first 20 designs. The three newest designs use Orca's standard sidebar to stay below the 64-theme plugin limit.
 - **23 terminal palettes:** a matching color palette for each scene.
 - **ASCII · Icons:** a file and folder icon theme to complete the workspace.
 - **Still-image fallbacks:** wallpapers remain available when video playback is unsupported or reduced motion is enabled.
@@ -149,7 +149,7 @@ Increase **Background Opacity** until text is comfortable to read, and try a dar
 
 | Folder | Contents |
 | --- | --- |
-| `themes/` | 69 app theme definitions |
+| `themes/` | 69 theme files (63 registered; Orca allows at most 64 per plugin) |
 | `terminal/` | 23 terminal color palettes |
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |

@@ -327,44 +327,14 @@
         "path": "themes/santa.json"
       },
       {
-        "id": "santa-flight-sidebar-dark",
-        "title": "ASCII · Santa Flight (dark sidebar)",
-        "path": "themes/santa-sidebar-dark.json"
-      },
-      {
-        "id": "santa-flight-sidebar-light",
-        "title": "ASCII · Santa Flight (light sidebar)",
-        "path": "themes/santa-sidebar-light.json"
-      },
-      {
         "id": "christmas-exe",
         "title": "ASCII · Christmas.exe",
         "path": "themes/christmas.json"
       },
       {
-        "id": "christmas-exe-sidebar-dark",
-        "title": "ASCII · Christmas.exe (dark sidebar)",
-        "path": "themes/christmas-sidebar-dark.json"
-      },
-      {
-        "id": "christmas-exe-sidebar-light",
-        "title": "ASCII · Christmas.exe (light sidebar)",
-        "path": "themes/christmas-sidebar-light.json"
-      },
-      {
         "id": "four-seasons",
         "title": "ASCII · Four Seasons",
         "path": "themes/seasons.json"
-      },
-      {
-        "id": "four-seasons-sidebar-dark",
-        "title": "ASCII · Four Seasons (dark sidebar)",
-        "path": "themes/seasons-sidebar-dark.json"
-      },
-      {
-        "id": "four-seasons-sidebar-light",
-        "title": "ASCII · Four Seasons (light sidebar)",
-        "path": "themes/seasons-sidebar-light.json"
       }
     ],
     "terminalThemes": [
