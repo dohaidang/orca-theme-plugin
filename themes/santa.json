@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#130d1e",
+    "--foreground": "#f8f2ff",
+    "--card": "#21162b",
+    "--popover": "#2a1934",
+    "--sidebar": "#1e0f1c",
+    "--primary": "#ffd35a",
+    "--primary-foreground": "#2b1900",
+    "--accent": "#43223a",
+    "--accent-foreground": "#fff5fb",
+    "--muted-foreground": "#c7b7d0",
+    "--border": "#60435c",
+    "--ring": "#ffd35a"
+  },
+  "background": {
+    "path": "images/santa.png",
+    "videoPath": "images/santa.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  }
+}

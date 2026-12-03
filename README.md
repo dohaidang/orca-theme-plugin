@@ -7,12 +7,12 @@
 <p align="center">A little motion. A lot of characters.</p>
 
 <p align="center">
-  20 animated designs · 60 app themes · 20 terminal palettes · File and folder icons
+  21 animated designs · 63 app themes · 21 terminal palettes · File and folder icons
 </p>
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
 
-Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch koi drift through a pond, northern lights move across the sky, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
+Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
 
 Every design includes a 30-second video loop and a still-image fallback. Choose matching sidebars or keep a familiar dark or light sidebar alongside your wallpaper.
 
@@ -20,9 +20,9 @@ Every design includes a 30-second video loop and a still-image fallback. Choose 
 
 ## What's included
 
-- **20 wallpaper designs:** 15 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
-- **60 app themes:** three sidebar variants for every design.
-- **20 terminal palettes:** a matching color palette for each scene.
+- **21 wallpaper designs:** 16 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
+- **63 app themes:** three sidebar variants for every design.
+- **21 terminal palettes:** a matching color palette for each scene.
 - **ASCII · Icons:** a file and folder icon theme to complete the workspace.
 - **Still-image fallbacks:** wallpapers remain available when video playback is unsupported or reduced motion is enabled.
 
@@ -85,6 +85,7 @@ Theme names in Orca begin with `ASCII ·`.
 | **Zen Garden** | Ripples spreading from mossy rocks in raked sand, with a falling maple, swaying bamboo and a glowing stone lantern; a light design |
 | **Hot Air Balloons** | Hot-air balloons rising and swaying over patchwork fields and soft hills, with a low sun and drifting clouds; a light design |
 | **Lemon Café** | Morning in a small café: leaf shadows swaying on the wall, steam curling from a cup, a bird crossing the window, lemons and a plant; a light design |
+| **Santa Flight** | Santa and three reindeer cross a snowy moonlit sky, dropping presents as fireworks bloom above a decorated fir |
 
 ## Choose your sidebar style
 
@@ -119,8 +120,8 @@ Increase **Background Opacity** until text is comfortable to read, and try a dar
 
 | Folder | Contents |
 | --- | --- |
-| `themes/` | 60 app theme definitions |
-| `terminal/` | 20 terminal color palettes |
+| `themes/` | 63 app theme definitions |
+| `terminal/` | 21 terminal color palettes |
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |
 

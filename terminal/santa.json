@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "mode": "dark",
+  "terminal": {
+    "background": "#130d1e",
+    "foreground": "#f8f2ff",
+    "cursor": "#ffd35a",
+    "black": "#32213d",
+    "red": "#f15b69",
+    "green": "#6fc48f",
+    "yellow": "#ffd35a",
+    "blue": "#7eb6e8",
+    "magenta": "#d68bdf",
+    "cyan": "#7bd3d6",
+    "white": "#f8f2ff"
+  }
+}

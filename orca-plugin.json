@@ -3,8 +3,8 @@
   "execution": "data",
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
-  "version": "1.6.8",
-  "description": "20 animated ASCII wallpapers (15 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+  "version": "1.7.0",
+  "description": "21 animated ASCII wallpapers (16 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
     "url": "https://github.com/dohaidang"
@@ -320,6 +320,21 @@
         "id": "lemon-cafe-sidebar-light",
         "title": "ASCII · Lemon Café (light sidebar)",
         "path": "themes/cafe-sidebar-light.json"
+      },
+      {
+        "id": "santa-flight",
+        "title": "ASCII · Santa Flight",
+        "path": "themes/santa.json"
+      },
+      {
+        "id": "santa-flight-sidebar-dark",
+        "title": "ASCII · Santa Flight (dark sidebar)",
+        "path": "themes/santa-sidebar-dark.json"
+      },
+      {
+        "id": "santa-flight-sidebar-light",
+        "title": "ASCII · Santa Flight (light sidebar)",
+        "path": "themes/santa-sidebar-light.json"
       }
     ],
     "terminalThemes": [
@@ -422,6 +437,11 @@
         "id": "lemon-cafe-term",
         "title": "ASCII · Lemon Café",
         "path": "terminal/cafe.json"
+      },
+      {
+        "id": "santa-flight-term",
+        "title": "ASCII · Santa Flight",
+        "path": "terminal/santa.json"
       }
     ],
     "iconThemes": [
