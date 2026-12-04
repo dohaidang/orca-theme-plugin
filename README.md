@@ -166,7 +166,7 @@ Increase **Background Opacity** until text is comfortable to read, and try a dar
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |
 
-Wallpaper stills are **1920 × 1080 PNGs**. Videos are **960 × 540 H.264 MP4**, **20 fps**, **30–32 seconds**, with no audio. File sizes vary by scene and remain within Orca's 8 MB plugin-media limit.
+Wallpaper stills are **1920 × 1080 PNGs**. Videos are **960 × 540 H.264 MP4**, **20 or 30 fps**, **30–32 seconds**, with no audio. Santa Flight and Christmas.exe use native 30 fps motion; every file remains within Orca's 8 MB plugin-media limit.
 
 ## Feedback and contributions
 
