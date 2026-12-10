@@ -4,7 +4,7 @@
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
   "version": "1.9.2",
-  "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+  "description": "23 animated ASCII wallpapers with coordinated app colors, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
     "url": "https://github.com/dohaidang"
@@ -27,29 +27,9 @@
         "path": "themes/coral.json"
       },
       {
-        "id": "coral-sunburst-sidebar-dark",
-        "title": "ASCII · Coral Sunburst (dark sidebar)",
-        "path": "themes/coral-sidebar-dark.json"
-      },
-      {
-        "id": "coral-sunburst-sidebar-light",
-        "title": "ASCII · Coral Sunburst (light sidebar)",
-        "path": "themes/coral-sidebar-light.json"
-      },
-      {
         "id": "cloud-drift",
         "title": "ASCII · Cloud Drift",
         "path": "themes/cloud.json"
-      },
-      {
-        "id": "cloud-drift-sidebar-dark",
-        "title": "ASCII · Cloud Drift (dark sidebar)",
-        "path": "themes/cloud-sidebar-dark.json"
-      },
-      {
-        "id": "cloud-drift-sidebar-light",
-        "title": "ASCII · Cloud Drift (light sidebar)",
-        "path": "themes/cloud-sidebar-light.json"
       },
       {
         "id": "honu-lagoon",
@@ -57,29 +37,9 @@
         "path": "themes/honu.json"
       },
       {
-        "id": "honu-lagoon-sidebar-dark",
-        "title": "ASCII · Honu Lagoon (dark sidebar)",
-        "path": "themes/honu-sidebar-dark.json"
-      },
-      {
-        "id": "honu-lagoon-sidebar-light",
-        "title": "ASCII · Honu Lagoon (light sidebar)",
-        "path": "themes/honu-sidebar-light.json"
-      },
-      {
         "id": "koi-pond",
         "title": "ASCII · Koi Pond",
         "path": "themes/koi.json"
-      },
-      {
-        "id": "koi-pond-sidebar-dark",
-        "title": "ASCII · Koi Pond (dark sidebar)",
-        "path": "themes/koi-sidebar-dark.json"
-      },
-      {
-        "id": "koi-pond-sidebar-light",
-        "title": "ASCII · Koi Pond (light sidebar)",
-        "path": "themes/koi-sidebar-light.json"
       },
       {
         "id": "jellyfish",
@@ -87,29 +47,9 @@
         "path": "themes/jelly.json"
       },
       {
-        "id": "jellyfish-sidebar-dark",
-        "title": "ASCII · Jellyfish (dark sidebar)",
-        "path": "themes/jelly-sidebar-dark.json"
-      },
-      {
-        "id": "jellyfish-sidebar-light",
-        "title": "ASCII · Jellyfish (light sidebar)",
-        "path": "themes/jelly-sidebar-light.json"
-      },
-      {
         "id": "paper-boats",
         "title": "ASCII · Paper Boats",
         "path": "themes/boats.json"
-      },
-      {
-        "id": "paper-boats-sidebar-dark",
-        "title": "ASCII · Paper Boats (dark sidebar)",
-        "path": "themes/boats-sidebar-dark.json"
-      },
-      {
-        "id": "paper-boats-sidebar-light",
-        "title": "ASCII · Paper Boats (light sidebar)",
-        "path": "themes/boats-sidebar-light.json"
       },
       {
         "id": "fireflies",
@@ -117,29 +57,9 @@
         "path": "themes/fire.json"
       },
       {
-        "id": "fireflies-sidebar-dark",
-        "title": "ASCII · Fireflies (dark sidebar)",
-        "path": "themes/fire-sidebar-dark.json"
-      },
-      {
-        "id": "fireflies-sidebar-light",
-        "title": "ASCII · Fireflies (light sidebar)",
-        "path": "themes/fire-sidebar-light.json"
-      },
-      {
         "id": "moonlit",
         "title": "ASCII · Moonlit",
         "path": "themes/moon.json"
-      },
-      {
-        "id": "moonlit-sidebar-dark",
-        "title": "ASCII · Moonlit (dark sidebar)",
-        "path": "themes/moon-sidebar-dark.json"
-      },
-      {
-        "id": "moonlit-sidebar-light",
-        "title": "ASCII · Moonlit (light sidebar)",
-        "path": "themes/moon-sidebar-light.json"
       },
       {
         "id": "aurora",
@@ -147,29 +67,9 @@
         "path": "themes/aurora.json"
       },
       {
-        "id": "aurora-sidebar-dark",
-        "title": "ASCII · Aurora (dark sidebar)",
-        "path": "themes/aurora-sidebar-dark.json"
-      },
-      {
-        "id": "aurora-sidebar-light",
-        "title": "ASCII · Aurora (light sidebar)",
-        "path": "themes/aurora-sidebar-light.json"
-      },
-      {
         "id": "neon-city",
         "title": "ASCII · Neon City",
         "path": "themes/neon.json"
-      },
-      {
-        "id": "neon-city-sidebar-dark",
-        "title": "ASCII · Neon City (dark sidebar)",
-        "path": "themes/neon-sidebar-dark.json"
-      },
-      {
-        "id": "neon-city-sidebar-light",
-        "title": "ASCII · Neon City (light sidebar)",
-        "path": "themes/neon-sidebar-light.json"
       },
       {
         "id": "rainy-window",
@@ -177,29 +77,9 @@
         "path": "themes/rain.json"
       },
       {
-        "id": "rainy-window-sidebar-dark",
-        "title": "ASCII · Rainy Window (dark sidebar)",
-        "path": "themes/rain-sidebar-dark.json"
-      },
-      {
-        "id": "rainy-window-sidebar-light",
-        "title": "ASCII · Rainy Window (light sidebar)",
-        "path": "themes/rain-sidebar-light.json"
-      },
-      {
         "id": "coral-reef",
         "title": "ASCII · Coral Reef",
         "path": "themes/reef.json"
-      },
-      {
-        "id": "coral-reef-sidebar-dark",
-        "title": "ASCII · Coral Reef (dark sidebar)",
-        "path": "themes/reef-sidebar-dark.json"
-      },
-      {
-        "id": "coral-reef-sidebar-light",
-        "title": "ASCII · Coral Reef (light sidebar)",
-        "path": "themes/reef-sidebar-light.json"
       },
       {
         "id": "snowfall-cabin",
@@ -207,29 +87,9 @@
         "path": "themes/snow.json"
       },
       {
-        "id": "snowfall-cabin-sidebar-dark",
-        "title": "ASCII · Snowfall Cabin (dark sidebar)",
-        "path": "themes/snow-sidebar-dark.json"
-      },
-      {
-        "id": "snowfall-cabin-sidebar-light",
-        "title": "ASCII · Snowfall Cabin (light sidebar)",
-        "path": "themes/snow-sidebar-light.json"
-      },
-      {
         "id": "cherry-blossom",
         "title": "ASCII · Cherry Blossom",
         "path": "themes/sakura.json"
-      },
-      {
-        "id": "cherry-blossom-sidebar-dark",
-        "title": "ASCII · Cherry Blossom (dark sidebar)",
-        "path": "themes/sakura-sidebar-dark.json"
-      },
-      {
-        "id": "cherry-blossom-sidebar-light",
-        "title": "ASCII · Cherry Blossom (light sidebar)",
-        "path": "themes/sakura-sidebar-light.json"
       },
       {
         "id": "viet-nam",
@@ -237,29 +97,9 @@
         "path": "themes/vietnam.json"
       },
       {
-        "id": "viet-nam-sidebar-dark",
-        "title": "ASCII · Việt Nam (dark sidebar)",
-        "path": "themes/vietnam-sidebar-dark.json"
-      },
-      {
-        "id": "viet-nam-sidebar-light",
-        "title": "ASCII · Việt Nam (light sidebar)",
-        "path": "themes/vietnam-sidebar-light.json"
-      },
-      {
         "id": "night-train",
         "title": "ASCII · Night Train",
         "path": "themes/train.json"
-      },
-      {
-        "id": "night-train-sidebar-dark",
-        "title": "ASCII · Night Train (dark sidebar)",
-        "path": "themes/train-sidebar-dark.json"
-      },
-      {
-        "id": "night-train-sidebar-light",
-        "title": "ASCII · Night Train (light sidebar)",
-        "path": "themes/train-sidebar-light.json"
       },
       {
         "id": "windmill-meadow",
@@ -267,29 +107,9 @@
         "path": "themes/windmill.json"
       },
       {
-        "id": "windmill-meadow-sidebar-dark",
-        "title": "ASCII · Windmill Meadow (dark sidebar)",
-        "path": "themes/windmill-sidebar-dark.json"
-      },
-      {
-        "id": "windmill-meadow-sidebar-light",
-        "title": "ASCII · Windmill Meadow (light sidebar)",
-        "path": "themes/windmill-sidebar-light.json"
-      },
-      {
         "id": "zen-garden",
         "title": "ASCII · Zen Garden",
         "path": "themes/zen.json"
-      },
-      {
-        "id": "zen-garden-sidebar-dark",
-        "title": "ASCII · Zen Garden (dark sidebar)",
-        "path": "themes/zen-sidebar-dark.json"
-      },
-      {
-        "id": "zen-garden-sidebar-light",
-        "title": "ASCII · Zen Garden (light sidebar)",
-        "path": "themes/zen-sidebar-light.json"
       },
       {
         "id": "hot-air-balloons",
@@ -297,29 +117,9 @@
         "path": "themes/balloons.json"
       },
       {
-        "id": "hot-air-balloons-sidebar-dark",
-        "title": "ASCII · Hot Air Balloons (dark sidebar)",
-        "path": "themes/balloons-sidebar-dark.json"
-      },
-      {
-        "id": "hot-air-balloons-sidebar-light",
-        "title": "ASCII · Hot Air Balloons (light sidebar)",
-        "path": "themes/balloons-sidebar-light.json"
-      },
-      {
         "id": "lemon-cafe",
         "title": "ASCII · Lemon Café",
         "path": "themes/cafe.json"
-      },
-      {
-        "id": "lemon-cafe-sidebar-dark",
-        "title": "ASCII · Lemon Café (dark sidebar)",
-        "path": "themes/cafe-sidebar-dark.json"
-      },
-      {
-        "id": "lemon-cafe-sidebar-light",
-        "title": "ASCII · Lemon Café (light sidebar)",
-        "path": "themes/cafe-sidebar-light.json"
       },
       {
         "id": "santa-flight",

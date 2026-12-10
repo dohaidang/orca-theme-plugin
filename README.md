@@ -7,14 +7,14 @@
 <p align="center">A little motion. A lot of characters.</p>
 
 <p align="center">
-  23 animated designs · 63 app themes · 23 terminal palettes · File and folder icons
+  23 animated designs · 23 app themes · 23 terminal palettes · File and folder icons
 </p>
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
 
 Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
 
-Every design includes a 30–32 second video loop and a still-image fallback. Choose matching sidebars or keep a familiar dark or light sidebar alongside your wallpaper.
+Every design includes a 30–32 second video loop, a still-image fallback, and coordinated application colors chosen for that artwork.
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
 
@@ -22,8 +22,8 @@ Every design includes a 30–32 second video loop and a still-image fallback. Ch
 
 - Adds the complete **Four Seasons** animated wallpaper and matching terminal palette.
 - Keeps the Four Seasons H.264 video within Orca's 8 MB plugin-media limit.
-- Keeps the plugin at 63 registered app themes, below Orca's 64-theme limit.
-- Uses supported opaque forest colors for both sidebars instead of alpha colors that Orca discards.
+- Keeps the plugin catalogue focused on one app theme per artwork.
+- Uses supported coordinated colors for Orca's host-owned sidebar surfaces.
 
 > [!NOTE]
 > Orca currently paints plugin wallpaper video beneath translucent terminal and chat surfaces only. The left workspace sidebar and right Explorer sidebar remain opaque host surfaces, so they receive coordinated theme colors but not the live video.
@@ -53,12 +53,12 @@ Every design includes a 30–32 second video loop and a still-image fallback. Ch
 
 - **Santa Flight** brings the original `santa.py` scene into Orca with Santa, three running reindeer, falling presents, fireworks, layered snow and a moonlit landscape.
 - **Christmas.exe** adapts `christmas_ascii.py` into a rotating character-built tree with a five-turn gold garland, depth-aware ornaments, gifts and a terminal-inspired perspective floor.
-- Both designs include coordinated, dark-sidebar and light-sidebar variants, matching terminal palettes, 30-second seamless H.264 loops and still-image fallbacks.
+- Both designs include coordinated app colors, matching terminal palettes, 30-second seamless H.264 loops and still-image fallbacks.
 
 ## What's included
 
 - **23 wallpaper designs:** 18 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
-- **63 app themes:** all 23 designs, plus dark and light sidebar variants for the first 20 designs. The three newest designs use Orca's standard sidebar to stay below the 64-theme plugin limit.
+- **23 app themes:** exactly one coordinated app theme for each wallpaper design.
 - **23 terminal palettes:** a matching color palette for each scene.
 - **ASCII · Icons:** a file and folder icon theme to complete the workspace.
 - **Still-image fallbacks:** wallpapers remain available when video playback is unsupported or reduced motion is enabled.
@@ -126,17 +126,9 @@ Theme names in Orca begin with `ASCII ·`.
 | **Christmas.exe** | A character-built Christmas tree slowly rotates with a spiral gold garland, colored ornaments, presents, snow and a terminal-style perspective grid |
 | **Four Seasons** | One lakeside tree and swing transition through spring petals, summer fireflies, autumn leaves and winter snow |
 
-## Choose your sidebar style
+## Coordinated application colors
 
-The first 20 designs have three variants. Santa Flight, Christmas.exe and Four Seasons use one coordinated app theme each so the plugin stays below Orca's 64-theme limit.
-
-| Variant | Sidebar appearance |
-| --- | --- |
-| `ASCII · <name>` | Colors coordinated with the wallpaper |
-| `ASCII · <name> (dark sidebar)` | Orca's built-in dark sidebar colors |
-| `ASCII · <name> (light sidebar)` | Orca's built-in light sidebar colors |
-
-App themes, terminal palettes, and file icons can be selected independently.
+Each wallpaper has one app theme with colors selected for its scene. App themes, terminal palettes, and file icons can still be selected independently.
 
 Animated wallpaper is not rendered inside Orca's left workspace sidebar or right Explorer sidebar. Those host-owned surfaces use the selected theme's coordinated solid colors.
 
@@ -155,13 +147,13 @@ Check that an `ASCII · …` app theme is selected, **Background Opacity** is be
 
 ### The wallpaper makes text difficult to read
 
-Increase **Background Opacity** until text is comfortable to read, and try a dark or light sidebar variant. Keep opacity below `1` to retain the wallpaper.
+Increase **Background Opacity** until text is comfortable to read. Keep opacity below `1` to retain the wallpaper.
 
 ## Package contents
 
 | Folder | Contents |
 | --- | --- |
-| `themes/` | 69 theme files (63 registered; Orca allows at most 64 per plugin) |
+| `themes/` | 23 app theme files, one for each wallpaper design |
 | `terminal/` | 23 terminal color palettes |
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |
