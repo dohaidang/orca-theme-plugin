@@ -12,7 +12,7 @@
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
 
-Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a clockwork solar system orbit an off-centre sun, a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
+Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a clockwork solar system orbit a radiant central sun, a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
 
 Every design includes a 30–32 second video loop, a still-image fallback, and coordinated application colors chosen for that artwork.
 
@@ -125,7 +125,7 @@ Theme names in Orca begin with `ASCII ·`.
 | **Santa Flight** | Santa and three reindeer cross a snowy moonlit sky, dropping presents as fireworks bloom above a decorated fir |
 | **Christmas.exe** | A character-built Christmas tree slowly rotates with a spiral gold garland, colored ornaments, presents, snow and a terminal-style perspective grid |
 | **Four Seasons** | One lakeside tree and swing transition through spring petals, summer fireflies, autumn leaves and winter snow |
-| **Helios Orrery** | Eight planets orbit an off-centre sun with a moon, asteroid belt, Saturn's rings and a periodic comet at 60 fps |
+| **Helios Orrery** | Eight planets orbit a radiant central sun with a moon, asteroid belt, Saturn's rings and a periodic comet at 60 fps |
 
 ## Coordinated application colors
 
