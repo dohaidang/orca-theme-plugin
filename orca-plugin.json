@@ -4,7 +4,7 @@
   "id": "living-ascii-themes",
   "name": "ASCII Themes",
   "version": "1.9.2",
-  "description": "23 animated ASCII wallpapers with coordinated app colors, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+  "description": "24 animated ASCII wallpapers with coordinated app colors, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
   "author": {
     "name": "dohaidang",
     "url": "https://github.com/dohaidang"
@@ -14,7 +14,7 @@
   "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
-    "alt": "ASCII Themes: an Orca workspace with animated pixel-art wallpapers from a collection of twenty-three designs"
+    "alt": "ASCII Themes: an Orca workspace with animated pixel-art wallpapers from a collection of twenty-four designs"
   },
   "engines": {
     "orca": ">=1.4.246"
@@ -135,6 +135,11 @@
         "id": "four-seasons",
         "title": "ASCII · Four Seasons",
         "path": "themes/seasons.json"
+      },
+      {
+        "id": "helios-orrery",
+        "title": "ASCII · Helios Orrery",
+        "path": "themes/helios.json"
       }
     ],
     "terminalThemes": [
@@ -252,6 +257,11 @@
         "id": "four-seasons-term",
         "title": "ASCII · Four Seasons",
         "path": "terminal/seasons.json"
+      },
+      {
+        "id": "helios-orrery-term",
+        "title": "ASCII · Helios Orrery",
+        "path": "terminal/helios.json"
       }
     ],
     "iconThemes": [

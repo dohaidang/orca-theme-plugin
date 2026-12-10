@@ -7,12 +7,12 @@
 <p align="center">A little motion. A lot of characters.</p>
 
 <p align="center">
-  23 animated designs · 23 app themes · 23 terminal palettes · File and folder icons
+  24 animated designs · 24 app themes · 24 terminal palettes · File and folder icons
 </p>
 
 ![ASCII Themes: a preview of the collection in Orca](images/cover.png)
 
-Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
+Bring your Orca workspace to life with wallpapers drawn in ASCII characters. Watch a clockwork solar system orbit an off-centre sun, a lakeside tree move through all four seasons, koi drift through a pond, northern lights move across the sky, Santa fly past the moon with his reindeer, a character-built Christmas tree rotate above a terminal grid, a night train cross the countryside, a windmill turn on a sunny meadow, ripples spread across a zen garden, hot-air balloons rise over the fields, steam curl up in a sunny café, or the Vietnamese flag wave over Ha Long Bay, with matching app and terminal colors, plus an ASCII file icon theme.
 
 Every design includes a 30–32 second video loop, a still-image fallback, and coordinated application colors chosen for that artwork.
 
@@ -57,9 +57,9 @@ Every design includes a 30–32 second video loop, a still-image fallback, and c
 
 ## What's included
 
-- **23 wallpaper designs:** 18 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
-- **23 app themes:** exactly one coordinated app theme for each wallpaper design.
-- **23 terminal palettes:** a matching color palette for each scene.
+- **24 wallpaper designs:** 19 dark designs and five light designs: Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons and Lemon Café.
+- **24 app themes:** exactly one coordinated app theme for each wallpaper design.
+- **24 terminal palettes:** a matching color palette for each scene.
 - **ASCII · Icons:** a file and folder icon theme to complete the workspace.
 - **Still-image fallbacks:** wallpapers remain available when video playback is unsupported or reduced motion is enabled.
 
@@ -125,6 +125,7 @@ Theme names in Orca begin with `ASCII ·`.
 | **Santa Flight** | Santa and three reindeer cross a snowy moonlit sky, dropping presents as fireworks bloom above a decorated fir |
 | **Christmas.exe** | A character-built Christmas tree slowly rotates with a spiral gold garland, colored ornaments, presents, snow and a terminal-style perspective grid |
 | **Four Seasons** | One lakeside tree and swing transition through spring petals, summer fireflies, autumn leaves and winter snow |
+| **Helios Orrery** | Eight planets orbit an off-centre sun with a moon, asteroid belt, Saturn's rings and a periodic comet at 60 fps |
 
 ## Coordinated application colors
 
@@ -153,12 +154,12 @@ Increase **Background Opacity** until text is comfortable to read. Keep opacity 
 
 | Folder | Contents |
 | --- | --- |
-| `themes/` | 23 app theme files, one for each wallpaper design |
-| `terminal/` | 23 terminal color palettes |
+| `themes/` | 24 app theme files, one for each wallpaper design |
+| `terminal/` | 24 terminal color palettes |
 | `icons/` | The ASCII file and folder icon theme |
 | `images/` | Wallpaper stills, video loops, the plugin icon, and cover image |
 
-Wallpaper stills are **1920 × 1080 PNGs**. Videos are **960 × 540 H.264 MP4**, **20 or 30 fps**, **30–32 seconds**, with no audio. Santa Flight and Christmas.exe use native 30 fps motion; every file remains within Orca's 8 MB plugin-media limit.
+Wallpaper stills are **1920 × 1080 PNGs**. Videos are **960 × 540 H.264 MP4**, **20, 30 or 60 fps**, **30–32 seconds**, with no audio. Helios Orrery uses native 60 fps motion; every file remains within Orca's 8 MB plugin-media limit.
 
 ## Feedback and contributions
 

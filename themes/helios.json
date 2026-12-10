@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#030712",
+    "--foreground": "#eef4ff",
+    "--card": "#0b172a",
+    "--popover": "#0e1d33",
+    "--sidebar": "#091321",
+    "--primary": "#ffc857",
+    "--primary-foreground": "#201304",
+    "--accent": "#193252",
+    "--accent-foreground": "#f5f8ff",
+    "--muted-foreground": "#9eb2cb",
+    "--border": "#2e4a6e",
+    "--ring": "#ffc857"
+  },
+  "background": {
+    "path": "images/helios.png",
+    "videoPath": "images/helios.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  }
+}
