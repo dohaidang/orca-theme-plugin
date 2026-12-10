@@ -18,6 +18,18 @@ Every design includes a 30–32 second video loop, a still-image fallback, and c
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
 
+## Redesign branch
+
+![Helios Orrery ASCII wallpaper with a radiant central sun and orbiting planets](images/helios.png)
+
+- Adds **Helios Orrery**, a new 60 FPS solar-system wallpaper with a central ASCII sun, eight orbiting planets, the Moon, an asteroid belt, Saturn's rings, and a seamless comet pass.
+- Gives every Helios planet a brighter, distinct light-and-shadow palette so it remains clear against the deep-space background.
+- Rebuilds the collection around smaller ASCII cells and smoother motion, with native 60 FPS animation where supported.
+- Redesigns Neon City, Rainy Window, Coral Reef, Snowfall Cabin, Cherry Blossom, Windmill Meadow, Zen Garden, Hot Air Balloons, Lemon Café, Four Seasons, and the seasonal scenes with richer detail and more natural movement.
+- Removes duplicated dark/light sidebar variants, leaving one coordinated app theme and one terminal palette for each artwork.
+- Expands the catalogue to **24 wallpapers, 24 app themes, and 24 terminal palettes**.
+- Refreshes the plugin cover with the complete 24-theme catalogue and Helios Orrery as the featured scene.
+
 ## New in v1.9.1
 
 - Adds the complete **Four Seasons** animated wallpaper and matching terminal palette.
