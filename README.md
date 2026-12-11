@@ -18,7 +18,7 @@ Every design includes a 30–32 second video loop, a still-image fallback, and c
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
 
-## Redesign branch
+## New in v2.0.0
 
 ![Helios Orrery ASCII wallpaper with a radiant central sun and orbiting planets](images/helios.png)
 
