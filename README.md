@@ -18,6 +18,12 @@ Every design includes a 30–32 second video loop, a still-image fallback, and c
 
 **Find it useful?** Please consider [giving this project a GitHub star](https://github.com/dohaidang/orca-theme-plugin). It helps other Orca users discover the themes and supports the project. Thank you!
 
+## New in v2.0.1
+
+- Reduces the installable plugin package below Orca's 50 MiB catalogue limit.
+- Optimizes 21 wallpaper videos while preserving their resolution, frame rate, duration, H.264 compatibility, and silent playback.
+- Keeps the original high-detail encodes for Four Seasons, Aurora, and Zen Garden.
+
 ## New in v2.0.0
 
 ![Helios Orrery ASCII wallpaper with a radiant central sun and orbiting planets](images/helios.png)
